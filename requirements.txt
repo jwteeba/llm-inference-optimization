@@ -1,0 +1,13 @@
+# Core model and inference
+torch
+transformers
+accelerate
+safetensors
+sentencepiece
+
+# vLLM inference server
+vllm==0.34.0
+
+# Benchmarking and HTTP client
+httpx
+numpy

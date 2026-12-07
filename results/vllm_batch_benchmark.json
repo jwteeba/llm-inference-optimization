@@ -1,0 +1,47 @@
+{
+    "experiment": "vllm_batch_inference",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "gpu": "NVIDIA GeForce RTX 2070 SUPER",
+    "precision": "FP16",
+    "vllm_version": "0.34.0",
+    "output_tokens_requested": 128,
+    "timestamp": "2026-12-07T01:23:19.105656+00:00",
+    "results": [
+        {
+            "batch_size": 1,
+            "num_runs": 5,
+            "average_batch_latency_seconds": 1.971403531600663,
+            "p95_batch_latency_seconds": 1.985949474001245,
+            "aggregate_throughput_tokens_per_second": 64.92836091049891,
+            "average_requests_per_second": 0.5072528196132727,
+            "average_generated_tokens_per_request": 128.0
+        },
+        {
+            "batch_size": 2,
+            "num_runs": 5,
+            "average_batch_latency_seconds": 2.0345831315993563,
+            "p95_batch_latency_seconds": 2.050167421999504,
+            "aggregate_throughput_tokens_per_second": 125.82430082311853,
+            "average_requests_per_second": 0.9830023501806137,
+            "average_generated_tokens_per_request": 128.0
+        },
+        {
+            "batch_size": 4,
+            "num_runs": 5,
+            "average_batch_latency_seconds": 2.05134955500107,
+            "p95_batch_latency_seconds": 2.081998809997458,
+            "aggregate_throughput_tokens_per_second": 249.59178641776285,
+            "average_requests_per_second": 1.9499358313887725,
+            "average_generated_tokens_per_request": 128.0
+        },
+        {
+            "batch_size": 8,
+            "num_runs": 5,
+            "average_batch_latency_seconds": 2.0615900970005896,
+            "p95_batch_latency_seconds": 2.0965243940008804,
+            "aggregate_throughput_tokens_per_second": 496.7039769398481,
+            "average_requests_per_second": 3.880499819842563,
+            "average_generated_tokens_per_request": 128.0
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "experiment": "concurrent_inference",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "gpu": "NVIDIA GeForce RTX 2070 SUPER",
+    "precision": "FP16",
+    "output_tokens_requested": 128,
+    "timestamp": "2026-12-07T01:12:26.882430+00:00",
+    "results": [
+        {
+            "concurrency": 1,
+            "requests": 1,
+            "total_tokens": 128,
+            "batch_duration_seconds": 2.2724784719976014,
+            "average_latency_seconds": 2.2701934360011364,
+            "p95_latency_seconds": 2.2701934360011364,
+            "throughput_tokens_per_second": 56.32616615614526,
+            "peak_gpu_allocated_gb": 0.9402904510498047,
+            "peak_gpu_reserved_gb": 0.96484375
+        },
+        {
+            "concurrency": 2,
+            "requests": 2,
+            "total_tokens": 256,
+            "batch_duration_seconds": 4.341787653997017,
+            "average_latency_seconds": 4.322546808500192,
+            "p95_latency_seconds": 4.340742307002074,
+            "throughput_tokens_per_second": 58.96188860464614,
+            "peak_gpu_allocated_gb": 0.9600906372070312,
+            "peak_gpu_reserved_gb": 1.015625
+        },
+        {
+            "concurrency": 4,
+            "requests": 4,
+            "total_tokens": 512,
+            "batch_duration_seconds": 9.022357635003573,
+            "average_latency_seconds": 8.99785644174699,
+            "p95_latency_seconds": 9.01845990899892,
+            "throughput_tokens_per_second": 56.747916754443445,
+            "peak_gpu_allocated_gb": 0.9970550537109375,
+            "peak_gpu_reserved_gb": 1.1171875
+        },
+        {
+            "concurrency": 8,
+            "requests": 8,
+            "total_tokens": 1024,
+            "batch_duration_seconds": 19.584459498997603,
+            "average_latency_seconds": 19.544915216250047,
+            "p95_latency_seconds": 19.578316845996596,
+            "throughput_tokens_per_second": 52.286354905654235,
+            "peak_gpu_allocated_gb": 1.0716404914855957,
+            "peak_gpu_reserved_gb": 1.3203125
+        }
+    ]
+}
